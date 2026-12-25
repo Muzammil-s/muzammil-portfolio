@@ -462,3 +462,27 @@ textarea:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* === Premium Visual Upgrades (Redesign Branch) === */
+@media (min-width: 980px) {
+  .project-card.is-featured:first-child {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+  }
+  .project-card.is-featured:first-child .project-shot {
+    aspect-ratio: auto;
+    height: 100%;
+    border-bottom: 0;
+    border-right: 1px solid var(--border);
+  }
+}
+
+.project-card:hover {
+  box-shadow: var(--shadow-card), var(--shadow-glow);
+}
+
+.card, .profile-card, .terminal-card, .skill-group, .ecosystem-proof, .mini-pillar, .about-main {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
