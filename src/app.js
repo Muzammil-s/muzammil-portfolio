@@ -532,6 +532,7 @@ init();
 
 /* === Scroll-Aware Header & Active Section Highlighting === */
 (function initScrollSpy() {
+  if (typeof document === 'undefined' || typeof window === 'undefined') return;
   const header = document.querySelector('.site-header');
   const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
   if (!header || !navLinks.length) return;
